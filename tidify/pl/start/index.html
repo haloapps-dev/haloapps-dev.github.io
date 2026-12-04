@@ -59,6 +59,11 @@
       });
       var url = 'https://play.google.com/store/apps/details?id=com.haloapps.tidify&hl=pl&referrer=' + encodeURIComponent(parts.join('&'));
       document.querySelectorAll('#play,[data-play]').forEach(function (a) { a.href = url; });
+      // Ad visitors on Android go straight to Google Play (4 Dec 2026: the extra landing tap lost most clicks).
+      // The page stays as a fallback; add ?stay=1 to see it.
+      if (q.get('utm_source') && !q.get('stay') && /Android/i.test(navigator.userAgent)) {
+        location.replace(url);
+      }
     })();
   </script>
 </body>
