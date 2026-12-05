@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://haloapps-dev.github.io/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://haloapps-dev.github.io/tidify/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://haloapps-dev.github.io/tidify/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/halo-scan/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tenniscoach/</loc><lastmod>2026-11-07</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/patterntrainer/</loc><lastmod>2026-11-04</lastmod></url>
@@ -27,7 +27,7 @@
   <url><loc>https://haloapps-dev.github.io/tidify/pl/zwalnianie-miejsca-android-zdjecia/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tidify/delete-duplicate-photos-android/</loc><lastmod>2026-11-20</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tidify/pl/usuwanie-duplikatow-zdjec-android/</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://haloapps-dev.github.io/tidify/ro/stergere-poze-duplicate-android/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://haloapps-dev.github.io/tidify/ro/stergere-poze-duplicate-android/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tidify/ro/eliberare-spatiu-android-poze/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tidify/pl/pelna-pamiec-android-co-usunac/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tidify/pl/usuwanie-zrzutow-ekranu-android/</loc><lastmod>2026-11-25</lastmod></url>
@@ -59,7 +59,7 @@
   <url><loc>https://haloapps-dev.github.io/tailtick/pl/jak-dlugo-spacerowac-z-psem/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tailtick/ro/cat-timp-plimbi-cainele/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tidify/clean-up-camera-roll-routine/</loc><lastmod>2026-11-15</lastmod></url>
-  <url><loc>https://haloapps-dev.github.io/tidify/similar-photos-keep-the-best/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://haloapps-dev.github.io/tidify/similar-photos-keep-the-best/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tailtick/how-to-weigh-your-dog-at-home/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tailtick/boarding-kennel-checklist/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tidify/samsung-gallery-storage-cleanup/</loc><lastmod>2026-11-17</lastmod></url>
@@ -81,6 +81,7 @@
   <url><loc>https://haloapps-dev.github.io/tidify/ro/recuperare-poze-sterse-android/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tidify/pl/zwolnij-miejsce-zdjecia-google/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tidify/ro/eliberare-spatiu-google-foto/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://haloapps-dev.github.io/tidify/pl/podobne-zdjecia-zostaw-najlepsze/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://haloapps-dev.github.io/tidify/pl/podobne-zdjecia-zostaw-najlepsze/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://haloapps-dev.github.io/tidify/ro/poze-similare-pastreaza-cea-mai-buna/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://haloapps-dev.github.io/tailtick/pl/jak-zwazyc-psa-w-domu/</loc><lastmod>2026-12-05</lastmod></url>
 </urlset>
