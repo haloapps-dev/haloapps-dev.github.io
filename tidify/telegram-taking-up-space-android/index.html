@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Telegram taking up space on Android? How to clear the cache safely | Sweepa</title>
+  <meta name="description" content="Telegram using gigabytes on your Android phone? Clear the cache in Storage Usage without losing chats, set Keep Media and a cache limit, and remove the copies saved to your gallery.">
+  <link rel="canonical" href="https://haloapps-dev.github.io/tidify/telegram-taking-up-space-android/">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/"><span class="dot"></span>Halo Apps</a>
+      <nav><a href="/tidify/">Sweepa</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Telegram taking up space on Android: how to clear it safely</h1>
+    <p class="lead">Telegram keeps a copy of the photos, videos, files and stickers you open, and with busy groups and channels that cache can grow to several gigabytes. The good news: your chats and media stay in the Telegram cloud, so clearing the cache frees space without losing them. The one thing to watch is the copies Telegram may have saved to your gallery, because those are ordinary files on your phone.</p>
+
+    <h2>Where Telegram's space goes</h2>
+    <table>
+      <thead><tr><th>Where</th><th>What is there</th><th>Safe to clear?</th></tr></thead>
+      <tbody>
+        <tr><td>Telegram cache</td><td>Photos, videos, documents, music and other files you opened or that downloaded automatically</td><td>Yes. Telegram's own screen says media stays in the cloud and can be downloaded again</td></tr>
+        <tr><td>Local database</td><td>The text of cached messages</td><td>Yes, but it never reaches zero; Telegram needs some data to work</td></tr>
+        <tr><td>Your gallery (an album usually called Telegram)</td><td>Copies saved while <em>Save to Gallery</em> was on, or that you saved by hand</td><td>Only after you check them: these are separate files, and clearing Telegram's cache does not remove them</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Steps: clear Telegram's cache</h2>
+    <ol>
+      <li>Open <strong>Telegram</strong> and go to <em>Settings</em>. On the redesigned Android app it is in the bottom bar.</li>
+      <li>Tap <em>Data and Storage</em>, then <em>Storage Usage</em>. Telegram shows how much of your device storage it uses, with a chart by type.</li>
+      <li>Untick any type you want to keep on the phone (for example <em>Music</em> or <em>Documents</em> you use offline), then tap <em>Clear Cache</em>. To clear just a few chats, select them in the list below and tap <em>Clear Selected</em>.</li>
+      <li>Optional: under <em>Local Database</em>, tap to clear cached message texts and compress the database. This can take a few minutes.</li>
+    </ol>
+    <p>Nothing is deleted from your chats. If you open an old photo or video later, Telegram downloads it again from the cloud. Secret chats are different: they are tied to one device (see the <a href="https://telegram.org/faq">Telegram FAQ</a>), so do not expect their media to come back. Menu names are from Telegram for Android's <a href="https://github.com/DrKLO/Telegram">open-source code</a>. Sources: <a href="https://telegram.org/blog/hidden-media-zero-storage-profile-pics">Telegram blog: Zero Storage Usage</a> and <a href="https://telegram.org/blog/cache-and-stickers">Telegram blog: Clearing Cache</a>.</p>
+
+    <section class="card">
+      <h2>Clear the copies in your gallery with swipes</h2>
+      <p>Telegram's cache is the easy part. The saved copies in your gallery sit next to your own photos, and memes, forwarded videos and screenshots from channels add up. Sweepa shows your photos one at a time, with groups for big videos, screenshots, duplicates and similar photos: swipe right to keep, left to put it in the Bin. Nothing is deleted until you review the Bin and confirm, and everything happens on your phone; your photos are never uploaded.</p>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.haloapps.tidify&amp;utm_source=site&amp;utm_medium=guide&amp;utm_campaign=telegram-taking-up-space-android">Get Sweepa on Google Play</a>
+      </div>
+    </section>
+
+    <h2>Steps: stop the cache growing back</h2>
+    <p>All of these are on the same <em>Settings &gt; Data and Storage &gt; Storage Usage</em> screen.</p>
+    <ul>
+      <li><strong>Keep Media.</strong> Under <em>Auto-remove cached media</em>, pick how long to keep files for <em>Private Chats</em>, <em>Groups</em> and <em>Channels</em> separately. Files you have not opened during that period are removed from the phone (they stay in the cloud). A short period for channels and a longer one for private chats works well. You can add exceptions for chats you want to keep longer.</li>
+      <li><strong>Maximum cache size.</strong> Set a limit; when the cache goes over it, the oldest media is removed from the device first.</li>
+    </ul>
+
+    <h2>Steps: limit auto-download</h2>
+    <ol>
+      <li>Go to <em>Settings &gt; Data and Storage</em>.</li>
+      <li>Under <em>Auto-Download Media</em>, open <em>On Mobile Data</em>, <em>On Wi-Fi</em> and <em>When Roaming</em> in turn.</li>
+      <li>Turn off <em>Videos</em> and <em>Files</em>, or lower the <em>Maximum file size</em>. Leave <em>Photos</em> on if you like seeing pictures straight away; they are small.</li>
+    </ol>
+    <p>Media you do not auto-download only uses space when you tap it, and Keep Media removes it again later.</p>
+
+    <h2>Steps: stop Telegram saving to your gallery</h2>
+    <ol>
+      <li>Go to <em>Settings &gt; Data and Storage</em> and find <em>Save to Gallery</em>.</li>
+      <li>Open <em>Private Chats</em>, <em>Groups</em> and <em>Channels</em> one by one. Each one automatically saves new <em>Photos</em> and <em>Videos</em> (up to a size you choose) when it is on.</li>
+      <li>Turn it off for groups and channels at least. If you want photos from one person or chat, add it as an <em>Exception</em> instead.</li>
+    </ol>
+    <p>This only affects new media. What was saved before stays in your gallery until you delete it there, for example with your gallery app, Files by Google's <em>Clean</em> tab (its <a href="https://support.google.com/files/answer/10434652?hl=en">Delete large files</a> card catches big saved videos), or the <a href="/tidify/delete-duplicate-photos-android/">duplicate photo steps</a> if you saved the same picture twice.</p>
+
+    <h2>Empty the trash to get the space back</h2>
+    <p>Gallery apps and Files by Google move deleted items to a trash or Recycle bin first, and they still use space until it is emptied. Check nothing you need is there, then empty it; <a href="/tidify/recover-deleted-photos-android-bin/">how the Trash and Recycle bin work</a> explains how long items stay. Next, clear the other big space users: <a href="/tidify/whatsapp-media-taking-space-android/">WhatsApp media</a>, <a href="/tidify/find-large-videos-android/">large videos</a> and <a href="/tidify/delete-screenshots-android/">screenshots in bulk</a>, or start with <a href="/tidify/storage-full-android-what-to-delete/">what to delete first when storage is full</a>.</p>
+
+    <p class="meta">Menu names are taken from Telegram for Android's English interface and differ between Telegram versions, phone makers and Android versions; Telegram redesigned its Android app in February 2026. If a menu is missing, update Telegram from Google Play. Telegram is a trademark of its owner; this guide is not affiliated with Telegram.</p>
+
+    <section class="card">
+      <h2>Get your gallery back in minutes</h2>
+      <p>Sweepa: swipe photo cleaner for Android. Big videos, screenshots, duplicates and similar photos in one place, reviewed before anything is deleted. Free to download.</p>
+      <div class="links">
+        <a href="https://play.google.com/store/apps/details?id=com.haloapps.tidify&amp;utm_source=site&amp;utm_medium=guide&amp;utm_campaign=telegram-taking-up-space-android">Get Sweepa on Google Play</a>
+        <a href="/tidify/">About the app</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">&copy; 2026 Halo Apps &middot; <a href="mailto:haloapps.dev@gmail.com">haloapps.dev@gmail.com</a></div>
+  </footer>
+</body>
+</html>
