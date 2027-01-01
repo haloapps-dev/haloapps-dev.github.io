@@ -17,7 +17,7 @@
   </header>
   <main class="wrap">
     <h1>Territory privacy policy</h1>
-    <p class="meta">Effective date: 9 November 2026 (updated 1 January 2027: walks saved to Apple Health if you choose; 30 December 2026: Friends this week on Game Center)</p>
+    <p class="meta">Effective date: 9 November 2026 (updated 1 January 2027: walks saved to Apple Health if you choose, and anonymous usage statistics if you say yes; 30 December 2026: Friends this week on Game Center)</p>
 
 <p>This policy has two parts. <a href="#iphone">The first</a> covers
 Territory for iPhone from version 1.1, which keeps everything on your
@@ -29,7 +29,9 @@ for Android and Territory for iPhone version 1.0, which work differently.</p>
 uses your location to plan walks from where you are, to guide you and to
 clear the streets you walk from your map. Your walks, your map and your
 settings are stored only on your iPhone. The app has no account, no
-server of its own, no analytics, no crash-reporting service and no ads.
+server of its own, no crash-reporting service and no ads. Only if you say
+yes, it sends anonymous usage events (like "a walk was finished, 20
+minutes") to Google Analytics for Firebase; never your location.
 The map you see comes from Apple. If you join "Friends this week",
 two numbers go to Apple's Game Center: your new streets this week and your
 best days in a row. Never where you walked. If you choose to save your
@@ -120,11 +122,27 @@ used for advertising or shared with anyone. To stop, turn the switch off
 in You, or remove Territory's access in the Health app (Sharing &rsaquo;
 Apps). Walks already saved stay in Health until you delete them there.</p>
 
+<h3 id="iphone-usage-statistics">Usage statistics (Google Analytics for Firebase), only with your yes</h3>
+<p>At the end of the first screens Territory asks "Help make it better?".
+Only if you tap Share, the app sends anonymous events to Google Analytics
+for Firebase: the app was opened, a route was planned (its minutes, its
+kind, and whether one fitted), a walk started, finished or was stopped
+(its kind, minutes rounded to five, distance rounded to 100 m, how many new
+streets, and how many walks you have made). Google also records the first
+time the app opens. Never coordinates, street, place or district names,
+never your route. Until you answer, nothing is sent; if you tap Don't
+share, nothing is ever sent. Events go under a random app-instance number,
+not linked to your name, Apple ID or email; no advertising ID, no IDFA,
+no IDFV, advertising features and ad personalisation off. Google keeps
+them for at most 14 months. Our legal basis is your consent; withdraw it
+any time with You &rsaquo; Share usage statistics, and the app stops
+sending at once.</p>
+
 <h3>What the iPhone app does not do</h3>
 <ul>
 <li>No account of ours, no sign-in to us, no server, no backup of ours. (Game Center, if you join, is Apple's.)</li>
-<li>No analytics, no crash-reporting service, no ads, no tracking across
-apps or websites, no advertising ID.</li>
+<li>No crash-reporting service, no ads, no tracking across apps or
+websites, no advertising ID. Usage statistics only if you said yes (above).</li>
 <li>No contacts, camera or microphone. Photos only if you choose to save
 a picture of a walk.</li>
 </ul>
